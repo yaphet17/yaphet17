@@ -1,8 +1,13 @@
-<img src="assets/header.svg" width="100%" alt="Yafet Berhanu, senior full-stack engineer. Backend and cloud in Java and Kotlin. Milan, Italy.">
+<a href="https://yafetberhanu.com">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/header-still.png">
+    <img src="assets/header.webp" width="100%" alt="Yafet Berhanu, senior full-stack engineer. Backend and cloud in Java and Kotlin. Milan, Italy. A jebena, the Ethiopian coffee pot, pours a cup and the steam spells Abol, the first round.">
+  </picture>
+</a>
 
 I design and ship APIs and cloud services with Java, Kotlin, and Spring Boot, mostly on Google Cloud.
 
-**[yafetberhanu.com](https://yafetberhanu.com)** &nbsp;&nbsp;&nbsp; **[LinkedIn](https://www.linkedin.com/in/yaphet-berhanu)**
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-website-dark.svg"><img src="assets/icon-website-light.svg" width="20" height="20" align="absmiddle" alt=""></picture>&nbsp; **[yafetberhanu.com](https://yafetberhanu.com)** &nbsp;&nbsp;&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-linkedin-dark.svg"><img src="assets/icon-linkedin-light.svg" width="20" height="20" align="absmiddle" alt=""></picture>&nbsp; **[LinkedIn](https://www.linkedin.com/in/yaphet-berhanu)**
 
 ## Selected work
 
@@ -23,5 +28,5 @@ I design and ship APIs and cloud services with Java, Kotlin, and Spring Boot, mo
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img src="assets/stack-light.svg" width="100%" alt="Backend: Java, Kotlin, Spring Boot. Data and cloud: PostgreSQL, Neo4j, Google Cloud, Kubernetes. Web and mobile: SvelteKit, Flutter.">
+  <img src="assets/stack-light.svg" width="100%" alt="Backend: Java, Kotlin, Spring Boot. Data and cloud: PostgreSQL, Neo4j, Google Cloud, Kubernetes. Web: Vue.js, Nuxt.js, TypeScript, Tailwind CSS.">
 </picture>
