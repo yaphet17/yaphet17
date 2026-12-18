@@ -1,9 +1,11 @@
+<p>
 <a href="https://yafetberhanu.com">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/header-still.png">
     <img src="assets/header.webp" width="100%" alt="Yafet Berhanu, senior full-stack engineer. Backend and cloud in Java and Kotlin. Milan, Italy. A jebena, the Ethiopian coffee pot, pours a cup and the steam spells Abol, the first round.">
   </picture>
 </a>
+</p>
 
 I design and ship APIs and cloud services with Java, Kotlin, and Spring Boot, mostly on Google Cloud.
 
@@ -11,12 +13,14 @@ I design and ship APIs and cloud services with Java, Kotlin, and Spring Boot, mo
 
 ## Selected work
 
+<p>
 <a href="https://github.com/yaphet17/lolae">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/lolae-dark.svg">
     <img src="assets/lolae-light.svg" width="100%" alt="Lolae turns one sales call transcript into a HubSpot update, a groomed Jira backlog and a Slack briefing.">
   </picture>
 </a>
+</p>
 
 **[Lolae](https://github.com/yaphet17/lolae)** turns a finished sales call into CRM updates, Jira changes and a Slack briefing, and asks for approval when it matters.
 
